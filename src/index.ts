@@ -1,14 +1,8 @@
-import { renderHtml } from "./renderHtml";
+import { Hono } from "hono";
+import { studentRoutes } from "./routes/student.routes";
 
-export default {
-	async fetch(request, env) {
-		const stmt = env.DB.prepare("SELECT * FROM comments LIMIT 3");
-		const { results } = await stmt.all();
+const app = new Hono<{ Bindings: Env }>();
 
-		return new Response(renderHtml(JSON.stringify(results, null, 2)), {
-			headers: {
-				"content-type": "text/html",
-			},
-		});
-	},
-} satisfies ExportedHandler<Env>;
+app.route("/api/students", studentRoutes);
+
+export default app;
