@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "feemanagement-school",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "67c68c2e-608c-4a8e-b58f-fffa6f71202d",
+			"database_name": "feemanagement-school"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
