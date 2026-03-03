@@ -26,7 +26,9 @@
 		"deploy": "wrangler deploy",
 		"dev": "pnpm seedLocalD1 && wrangler dev",
 		"predeploy": "wrangler d1 migrations apply DB --remote",
-		"seedLocalD1": "wrangler d1 migrations apply DB --local"
+		"seedLocalD1": "wrangler d1 migrations apply DB --local",
+		"seed": "wrangler d1 execute DB --local --file ./seed/seed.sql",
+  "seed:remote": "wrangler d1 execute DB --remote --file ./seed/seed.sql"
 	},
 	"dependencies": {
 		"drizzle-orm": "^0.45.1",
