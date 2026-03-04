@@ -3,5 +3,5 @@ ignoredBuiltDependencies:
   - sharp
   - workerd
 packages:
-  - "apps/*"
+  - "src/*"
   - "packages/*"
