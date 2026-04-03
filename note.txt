@@ -1,0 +1,14 @@
+-- check table
+pnpm wrangler d1 execute DB --local --command "SELECT * FROM students;"
+--- check table
+pnpm exec wrangler d1 execute DB --local --command "SELECT name FROM sqlite_master WHERE type='table';"
+
+
+--- run seed For LOCAL
+pnpm exec wrangler d1 execute DB --local --file ./seed/seed.sql
+--- run seed For REMOTE
+pnpm exec wrangler d1 execute DB --remote --file ./seed/seed.sql
+
+
+--- view table
+pnpm exec wrangler d1 execute DB --local --command "SELECT * FROM students;"
